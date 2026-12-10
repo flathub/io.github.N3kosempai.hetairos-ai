@@ -28,7 +28,7 @@ modules:
       - install -Dm644 share/icons/hicolor/512x512/apps/io.github.N3kosempai.hetairos-ai.png /app/share/icons/hicolor/512x512/apps/io.github.N3kosempai.hetairos-ai.png
     sources:
       - type: archive
-        url: https://github.com/N3koSempai/hetairos-ai/releases/download/v5.10.0/hetairos-ai-5.10.0-x86_64.tar.gz
-        sha256: 8d49a78baed4ff15da860ec8a5f562c6168291ff0ae33ad1f54439ff7a096f58
+        url: https://github.com/N3koSempai/hetairos-ai/releases/download/v5.12.0/hetairos-ai-5.12.0-x86_64.tar.gz
+        sha256:  577e5247f41d04baf74f691b85a5033f2fef6840fe5c4abdae276717498495aa
         only-arches:
           - x86_64
